@@ -1,0 +1,41 @@
+# Dependencies
+node_modules
+**/node_modules
+
+# Build outputs
+**/dist
+**/.next
+**/.turbo
+
+# Development files
+**/.env
+**/.env.local
+**/.env.*.local
+
+# IDE
+.idea
+.vscode
+**/*.swp
+**/*.swo
+
+# Git
+.git
+.gitignore
+
+# Docker
+**/Dockerfile
+**/.dockerignore
+
+# Tests & coverage
+**/coverage
+**/*.spec.ts
+**/*.test.ts
+**/*.test.tsx
+
+# Misc
+**/*.log
+**/*.md
+**/LICENSE
+.editorconfig
+.prettierrc
+.eslintrc*

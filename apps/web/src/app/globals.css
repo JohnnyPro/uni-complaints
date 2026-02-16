@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-crimson: #A51C30;
+  --color-crimson-light: #C1384A;
+  --color-crimson-dark: #8A1526;
+  --color-accent: #A51C30;
+  --color-ivory: #F9F6F1;
+  --color-harvard-dark: #1E1E1E;
+  --color-harvard-darker: #161616;
+  --color-harvard-medium: #2A2A2A;
+}
